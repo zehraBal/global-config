@@ -7,7 +7,7 @@ spring:
   datasource:
     url: jdbc:postgresql://user-db:5432/${POSTGRES_DB}
     username: ${POSTGRES_USER}
-    password: ${DOCKER_DB_PSWD}
+    password: ${POSTGRES_PASSWORD}
   jpa:
     hibernate:
       ddl-auto: update

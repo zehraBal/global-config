@@ -7,7 +7,7 @@ spring:
   datasource:
     url: jdbc:postgresql://postgres-task:5432/${POSTGRES_TASK_DB}
     username: ${POSTGRES_TASK_USER}
-    password: ${DOCKER_DB_PSWD}
+    password: ${POSTGRES_TASK_PASSWORD}
   jpa:
     hibernate:
       ddl-auto: update
